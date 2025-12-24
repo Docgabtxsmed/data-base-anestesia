@@ -1,0 +1,312 @@
+[
+  {
+    "nome": "Neuroanestesia e Cuidados Neurointensivos",
+    "descricao": "Aqui você encontrará diversos recursos e base de dados para o estudo do manejo perioperatório de pacientes Neurocríticos Neuroanestesia e Cuidados Neurointensivos.",
+    "link": "https://notebooklm.google.com/notebook/4750b5d9-e514-402b-b59a-4b37b2afc2d7"
+  },
+  {
+    "nome": "Anestesia para Cirurgia Cardiaca",
+    "descricao": "Estudos de Anestesiologia para cirurgia cardiaca",
+    "link": "https://notebooklm.google.com/notebook/c46b178d-d679-4390-a7ac-1b46a50e4352"
+  },
+  {
+    "nome": "Anestesia Obstétrica",
+    "descricao": "Local para Aprendizagem em Anestudos de Anestesiologia para cirurgia obstétrica",
+    "link": "https://notebooklm.google.com/notebook/13cdd752-ea10-4382-945a-26b0a8ca1f94"
+  },
+  {
+    "nome": "Ventilação Mecânica no Perioperatório",
+    "descricao": "Princípios fisiológicos do manejo ventilatório no perioperatório.",
+    "link": "https://notebooklm.google.com/notebook/d82e1be1-f3b3-45c6-a57a-bb176c900ef8 "
+  },
+  {
+    "nome": "Manejo Hemodinâmico Avançado",
+    "descricao": "Princípios fisiológicos e farmacológicos do manejo do paciente em estado de choque.",
+    "link": " https://notebooklm.google.com/notebook/5b1fb032-afe7-476e-96d7-0336794d8a4e"
+  },
+  {
+    "nome": "Manejo da Dor Aguda e Crônica",
+    "descricao": "Princípios fisiológicos e farmacológicos do cuidado e tratamento de dor intervencionistas para o tratamento da dor.",
+    "link": " https://notebooklm.google.com/notebook/19a2611e-6c08-49a3-9844-03778444773f"
+  },
+  {
+    "nome": "Via Aérea Difícil",
+    "descricao": "Algoritmos e estratégias para abordagem de vias aéreas complexas e intubação difícil.",
+    "link": " https://notebooklm.google.com/notebook/b186a281-cd40-42a2-ac95-b9337f3436b9"
+  },
+  {
+    "nome": "Anestesia para Cirurgia Torácica Não Cardíaca",
+    "descricao": "Manejo da ventilação unipulmonar, fisiologia do shunt pulmonar, posicionamento lateral e estratégias protetoras para procedimentos como VATS e pneumonectomia.",
+    "link": "https://notebook.lm/anestesia_toracica_nao_cardiaca",
+    "tags": [
+      "toracica",
+      "VUP",
+      "fisiologia respiratoria",
+      "bloqueio paravertebral"
+    ]
+  },
+  {
+    "nome": "Anestesia para Cirurgia Vascular e Endovascular",
+    "descricao": "Foco na proteção orgânica (renal e cerebral) durante o clampeamento aórtico, manejo de grandes perdas volêmicas e controle da hipertensão e aterosclerose subjacente.",
+    "link": "https://notebook.lm/anestesia_vascular_avancada",
+    "tags": [
+      "vascular",
+      "aneurisma",
+      "protecao organica",
+      "carotida"
+    ]
+  },
+  {
+    "nome": "Medicina Perioperatória e Protocolos ERAS",
+    "descricao": "Abordagem multidisciplinar e baseada em evidências para otimização pré-operatória, manejo intraoperatório com restrição hídrica e analgesia multimodal, visando rápida recuperação.",
+    "link": "https://notebook.lm/medicina_perioperatoria_eras",
+    "tags": [
+      "otimizacao",
+      "recuperacao",
+      "protocolo",
+      "ERAS"
+    ]
+  },
+  {
+    "nome": "Anestesia em Trauma e Queimados",
+    "descricao": "Ressuscitação em controle de danos, manejo da coagulopatia induzida por trauma (TIC) e considerações farmacológicas e fisiológicas específicas em pacientes gravemente queimados.",
+    "link": "https://notebook.lm/anestesia_trauma_queimados",
+    "tags": [
+      "trauma",
+      "queimados",
+      "coagulopatia",
+      "controle de danos"
+    ]
+  },
+  {
+    "nome": "Anestesia para Transplante Hepático e Renal",
+    "descricao": "Manejo das alterações hemodinâmicas drásticas durante as fases anepática e de reperfusão, controle da coagulação e manipulação de imunossupressores.",
+    "link": "https://notebook.lm/anestesia_transplantes_maiores",
+    "tags": [
+      "transplante",
+      "figado",
+      "reperfusao",
+      "coagulacao"
+    ]
+  },
+  {
+    "nome": "Farmacologia Clínica em Anestesiologia",
+    "descricao": "Análise aprofundada da farmacocinética e farmacodinâmica dos principais agentes anestésicos inalatórios e venosos, modelos PK/PD e interações medicamentosas complexas.",
+    "link": "https://notebook.lm/farmacologia_avancada_anestesicos",
+    "tags": [
+      "farmacocinetica",
+      "PD",
+      "drogas",
+      "modelos"
+    ]
+  },
+  {
+    "nome": "Monitorização Avançada em Anestesia",
+    "descricao": "Utilização de tecnologias de monitorização como oximetria cerebral (NIRS), débito cardíaco (PiCCO/FloTrac) e monitorização eletroencefalográfica (BIS/Entropy).",
+    "link": "https://notebook.lm/monitorizacao_avancada_sba",
+    "tags": [
+      "monitorizacao",
+      "NIRS",
+      "DC",
+      "BIS"
+    ]
+  },
+  {
+    "nome": "Anestesia Ambulatorial e 'Fast-Tracking'",
+    "descricao": "Seleção rigorosa de pacientes, utilização de anestesia balanceada de curta ação e critérios de alta acelerados para maximizar a eficiência e segurança em procedimentos ambulatoriais.",
+    "link": "https://notebook.lm/anestesia_ambulatorial_safe",
+    "tags": [
+      "ambulatorial",
+      "fast-track",
+      "alta",
+      "curta acao"
+    ]
+  },
+  {
+    "nome": "Anestesia Geriátrica e Fragilidade",
+    "descricao": "Avaliação da reserva fisiológica diminuída, prevenção e manejo do Delirium Pós-Operatório (DPO) e considerações farmacológicas específicas para o paciente idoso.",
+    "link": "https://notebook.lm/anestesia_geriatrica_delirium",
+    "tags": [
+      "geriatria",
+      "fragilidade",
+      "DPO",
+      "farmacologia"
+    ]
+  },
+  {
+    "nome": "Anestesia para Cirurgia Ortopédica e do Quadril",
+    "descricao": "Manejo da perda sanguínea em artroplastias de grande porte, prevenção da embolia gordurosa e aplicação de bloqueios regionais para controle da dor pós-operatória.",
+    "link": "https://notebook.lm/anestesia_ortopedica_avancada",
+    "tags": [
+      "ortopedia",
+      "artroplastia",
+      "bloqueio regional",
+      "embolia gordurosa"
+    ]
+  },
+  {
+    "nome": "Anestesia em Oftalmologia e Otorrinolaringologia",
+    "descricao": "Técnicas de bloqueio peribulbar e retrobulbar, manejo do reflexo oculocardíaco e considerações sobre posicionamento e via aérea em cirurgias de ouvido e laringe.",
+    "link": "https://notebook.lm/anestesia_oftalmo_ORL",
+    "tags": [
+      "oftalmologia",
+      "ORL",
+      "bloqueios",
+      "reflexo oculocardiaco"
+    ]
+  },
+  {
+    "nome": "Uso de Ultrassom em Anestesiologia (POCUS)",
+    "descricao": "Utilização do ultrassom para guiar acessos vasculares, identificar estruturas para bloqueios regionais e realizar avaliações point-of-care de pulmão e coração.",
+    "link": "https://notebook.lm/ultrassom_em_anestesia_POCUS",
+    "tags": [
+      "ultrassom",
+      "bloqueio regional",
+      "POCUS",
+      "acesso vascular"
+    ]
+  },
+  {
+    "nome": "Manejo de Coagulopatias e Transfusão Sanguínea Maciça",
+    "descricao": "Diagnóstico e tratamento de distúrbios de coagulação utilizando testes viscoelásticos (TEG/ROTEM) e aplicação de protocolos de transfusão maciça.",
+    "link": "https://notebook.lm/coagulopatia_transfusao_critica",
+    "tags": [
+      "coagulacao",
+      "TEG",
+      "transfusao",
+      "sangramento macico"
+    ]
+  },
+  {
+    "nome": "Anestesia para Cirurgia Bariátrica",
+    "descricao": "Desafios do manejo da via aérea no paciente obeso mórbido, farmacocinética alterada, síndrome da apneia do sono e prevenção de complicações respiratórias pós-operatórias.",
+    "link": "https://notebook.lm/anestesia_bariatrica_avancada",
+    "tags": [
+      "bariatrica",
+      "obesidade",
+      "via aerea",
+      "farmacologia"
+    ]
+  },
+  {
+    "nome": "Anestesia fora do Centro Cirúrgico (NORA)",
+    "descricao": "Gerenciamento de pacientes em ambientes remotos (Ressonância Magnética, Hemodinâmica, Eletrofisiologia), desafios logísticos e segurança do paciente em locais não padronizados.",
+    "link": "https://notebook.lm/anestesia_NORA_desafios",
+    "tags": [
+      "NORA",
+      "hemodinamica",
+      "ressonancia",
+      "seguranca"
+    ]
+  },
+  {
+    "nome": "Anestesia para Endoscopia e Broncoscopia",
+    "descricao": "Técnicas de sedação profunda e anestesia geral para procedimentos gastrointestinais e pulmonares, com ênfase no compartilhamento da via aérea com o endoscopista.",
+    "link": "https://notebook.lm/anestesia_endoscopia_broncoscopia",
+    "tags": [
+      "endoscopia",
+      "sedacao",
+      "via aerea compartilhada",
+      "broncoscopia"
+    ]
+  },
+  {
+    "nome": "Princípios de Segurança e Qualidade em Anestesia",
+    "descricao": "Cultura de segurança, sistemas de notificação de eventos adversos, listas de verificação (checklists), simulação clínica e manejo de crises em sala cirúrgica.",
+    "link": "https://notebook.lm/seguranca_qualidade_anestesia",
+    "tags": [
+      "seguranca",
+      "qualidade",
+      "simulacao",
+      "human factors"
+    ]
+  },
+  {
+    "nome": "Fisiologia Pulmonar Aplicada e Estratégias de Proteção",
+    "descricao": "Compreensão da mecânica respiratória, volumes pulmonares e aplicação de PEEP/manobras de recrutamento para prevenir Lesão Pulmonar Associada à Ventilação (VALI).",
+    "link": "https://notebook.lm/fisiologia_pulmonar_protecao",
+    "tags": [
+      "pulmonar",
+      "VALI",
+      "PEEP",
+      "mecanica respiratoria"
+    ]
+  },
+  {
+    "nome": "Anestesia para Cirurgia Urológica",
+    "descricao": "Manejo da Síndrome de Ressecção Transuretral da Próstata (TURP), complicações de procedimentos laparoscópicos em Trendelenburg e anestesia para nefrectomias.",
+    "link": "https://notebook.lm/anestesia_urologia_TURP",
+    "tags": [
+      "urologia",
+      "TURP",
+      "posicionamento",
+      "laparoscopia"
+    ]
+  },
+  {
+    "nome": "Anestesia em Endocrinopatias Complexas",
+    "descricao": "Preparo e manejo intraoperatório de pacientes com feocromocitoma, tireotoxicose, crises adrenais e controle glicêmico estrito em diabetes mellitus.",
+    "link": "https://notebook.lm/anestesia_endocrinologia",
+    "tags": [
+      "endocrinologia",
+      "feocromocitoma",
+      "diabetes",
+      "tireoide"
+    ]
+  },
+  {
+    "nome": "Emergências Anafiláticas e Alergia em Anestesia",
+    "descricao": "Diagnóstico rápido, tratamento imediato da anafilaxia perioperatória e investigação etiológica de reações de hipersensibilidade a agentes anestésicos e látex.",
+    "link": "https://notebook.lm/anafilaxia_alergia_perioperatoria",
+    "tags": [
+      "anafilaxia",
+      "emergencia",
+      "hipersensibilidade",
+      "drogas"
+    ]
+  },
+  {
+    "nome": "Avaliação Pré-Anestésica (APA) Estratificada",
+    "descricao": "Estratificação de risco cardiológico (RCRI), pulmonar e hepático, otimização de comorbidades crônicas e indicação de exames complementares baseada em evidência.",
+    "link": "https://notebook.lm/avaliacao_pre_anestesica_avancada",
+    "tags": [
+      "pre-operatorio",
+      "risco cirurgico",
+      "APA",
+      "otimizacao"
+    ]
+  },
+  {
+    "nome": "Bloqueios Regionais do Tronco e Parede Abdominal",
+    "descricao": "Técnicas avançadas de bloqueios fasciais guiados por ultrassom, como TAP, QL (Quadratus Lumborum) e PECS, para analgesia multimodal em cirurgia geral e ginecológica.",
+    "link": "https://notebook.lm/bloqueios_tronco_parede",
+    "tags": [
+      "bloqueio regional",
+      "ultrassom",
+      "TAP",
+      "analgesia"
+    ]
+  },
+  {
+    "nome": "Anestesia para Cirurgia Oncológica e Citorredução",
+    "descricao": "Considerações específicas sobre o impacto da anestesia (opioides, agentes voláteis) na imunidade e recorrência do câncer, e manejo de grandes cirurgias citorredutoras complexas.",
+    "link": "https://notebook.lm/anestesia_oncologia_imunidade",
+    "tags": [
+      "oncologia",
+      "imunomodulacao",
+      "citorreducao",
+      "HIPEC"
+    ]
+  },
+  {
+    "nome": "Anestesia para Procedimentos de Radiologia Intervencionista",
+    "descricao": "Garantir imobilidade e segurança em procedimentos que exigem monitorização sob fluoroscopia ou angiografia, como embolizações e ablações tumorais.",
+    "link": "https://notebook.lm/anestesia_radiologia_intervencionista",
+    "tags": [
+      "NORA",
+      "intervencao",
+      "embolizacao",
+      "sedacao"
+    ]
+  }
+]
